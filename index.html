@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-header">
+            <h1>Snake Game</h1>
+            <div class="header-right">
+                <div class="score-container">
+                    <span>Score: </span>
+                    <span id="score">0</span>
+                </div>
+                <div class="high-score-container">
+                    <span>High Score: </span>
+                    <span id="highScore">0</span>
+                </div>
+                <button id="soundToggle" class="sound-toggle">🔊 Sound On</button>
+            </div>
+        </div>
+        
+        <div class="game-wrapper">
+            <canvas id="gameCanvas"></canvas>
+            
+            <div id="startScreen" class="screen">
+                <h2>Welcome to Snake!</h2>
+                <p>Use arrow keys to control the snake</p>
+                <p>Eat the food to grow and increase your score</p>
+                <button id="startButton" class="button">Start Game</button>
+            </div>
+            
+            <div id="gameOverScreen" class="screen hidden">
+                <h2>Game Over!</h2>
+                <p>Final Score: <span id="finalScore">0</span></p>
+                <p>High Score: <span id="finalHighScore">0</span></p>
+                <button id="restartButton" class="button">Play Again</button>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <p>Press <kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> to move</p>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
+
